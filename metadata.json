@@ -1,0 +1,7 @@
+{
+  "name": "MUST EX_Onboarding Module",
+  "description": "A premium fintech onboarding flow featuring identity verification, account creation, and secure data handling.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
